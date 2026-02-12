@@ -1,0 +1,34 @@
+{
+  "name": "@cloud9-labs/mcp-discord",
+  "version": "0.1.0",
+  "description": "Discord MCP Server - Interact with Discord API via Model Context Protocol",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-discord": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "discord",
+    "api",
+    "bot"
+  ],
+  "author": "Cloud9 Labs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cloud9-labs/mcp-discord.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

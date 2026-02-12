@@ -1,0 +1,12 @@
+name: mcp-discord
+description: Discord MCP Server - Interact with Discord API via Model Context Protocol
+version: 0.1.0
+author: Cloud9 Labs
+license: MIT
+
+config:
+  discordBotToken:
+    type: string
+    description: Discord Bot Token (from Discord Developer Portal)
+    required: true
+    env: DISCORD_BOT_TOKEN
